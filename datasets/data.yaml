@@ -1,0 +1,7 @@
+train: C:\Users\Administrator\Desktop\app\datasets\train
+val: C:\Users\Administrator\Desktop\app\datasets\valid
+
+
+nc: 6
+names: ['Bad Welding', 'Crack', 'Excess Reinforcement', 'Good Welding', 'Porosity', 'Spatters']
+

@@ -1,0 +1,47 @@
+# Virtual environment
+.venv/
+.env
+
+# IDE settings
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Python compiled files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Data files
+*.csv
+*.dat
+*.sqlite
+*.db
+
+# Model files (large files, consider using Git LFS)
+*.pt
+*.pth
+
+# Video and image files (large files)
+*.mp4
+*.avi
+*.mkv
+*.jpg
+*.png
+*.jpeg
+*.bmp
+
+# Log files
+*.log
+
+# Build artifacts
+*.egg-info/
+dist/
+build/
+
+# OS files
+.DS_Store
+Thumbs.db

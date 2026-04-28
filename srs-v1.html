@@ -1,0 +1,125 @@
+<html><head><meta charset="utf-8" /><link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/gh/shuzijun/markdown-editor@2.0.5/src/main/resources/vditor/dist/index.css"/><script src="https://cdn.jsdelivr.net/gh/shuzijun/markdown-editor@2.0.5/src/main/resources/vditor/dist/js/i18n/zh_CN.js"></script><script src="https://cdn.jsdelivr.net/gh/shuzijun/markdown-editor@2.0.5/src/main/resources/vditor/dist/method.min.js"></script></head><body style="width: 1075px;"><div class="vditor-reset" id="preview"><h1 id="软件需求规格说明书">软件需求规格说明书<a id="vditorAnchor-软件需求规格说明书" class="vditor-anchor" href="#软件需求规格说明书"><svg viewBox="0 0 16 16" version="1.1" width="16" height="16"><path fill-rule="evenodd" d="M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z"></path></svg></a></h1>
+<p><strong>项目名称：</strong> 航空制造多模态质量检测智能体</p>
+<p><strong>编制日期：</strong> 2026年2月26日</p>
+<p><strong>密级：</strong> 内部</p>
+<hr />
+<h2 id="1--引言">1. 引言<a id="vditorAnchor-1--引言" class="vditor-anchor" href="#1--引言"><svg viewBox="0 0 16 16" version="1.1" width="16" height="16"><path fill-rule="evenodd" d="M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z"></path></svg></a></h2>
+<h3 id="1-1-编写目的">1.1 编写目的<a id="vditorAnchor-1-1-编写目的" class="vditor-anchor" href="#1-1-编写目的"><svg viewBox="0 0 16 16" version="1.1" width="16" height="16"><path fill-rule="evenodd" d="M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z"></path></svg></a></h3>
+<p>本文档旨在明确“航空制造多模态质量检测智能体”的功能需求、性能需求、接口需求及运行环境要求。本文档将作为系统设计、开发、测试及验收的依据，确保最终交付的系统能够满足航空制造过程中加工、装配异常检测需求。</p>
+<h3 id="1-2-项目背景">1.2 项目背景<a id="vditorAnchor-1-2-项目背景" class="vditor-anchor" href="#1-2-项目背景"><svg viewBox="0 0 16 16" version="1.1" width="16" height="16"><path fill-rule="evenodd" d="M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z"></path></svg></a></h3>
+<p>航空制造业对零部件的质量要求极高，传统的人工目视检测存在效率低、漏检率高、标准不一等痛点。本项目旨在利用人工智技术，构建一套智能化的质检代理系统，实现对加工装配过程异常的自动化检测，提升产品质量，降低返工成本。</p>
+<h3 id="1-3-适用范围">1.3 适用范围<a id="vditorAnchor-1-3-适用范围" class="vditor-anchor" href="#1-3-适用范围"><svg viewBox="0 0 16 16" version="1.1" width="16" height="16"><path fill-rule="evenodd" d="M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z"></path></svg></a></h3>
+<p>本系统适用于航空制造企业中的以下业务场景：<br />
+加工工艺环节：焊接、冲压、打磨、喷漆、电镀。装配工艺环节：部装系统、总装系统。</p>
+<hr />
+<h2 id="2--总体描述">2. 总体描述<a id="vditorAnchor-2--总体描述" class="vditor-anchor" href="#2--总体描述"><svg viewBox="0 0 16 16" version="1.1" width="16" height="16"><path fill-rule="evenodd" d="M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z"></path></svg></a></h2>
+<h3 id="2-1-产品愿景">2.1 产品愿景<a id="vditorAnchor-2-1-产品愿景" class="vditor-anchor" href="#2-1-产品愿景"><svg viewBox="0 0 16 16" version="1.1" width="16" height="16"><path fill-rule="evenodd" d="M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z"></path></svg></a></h3>
+<p>构建一个具备“感知 - 分析 - 决策”能力的智能体，不仅能识别缺陷，还能根据历史数据优化检测策略，实现从“被动检测”向“主动预防”的转变。</p>
+<h3 id="2-2-运行环境">2.2 运行环境<a id="vditorAnchor-2-2-运行环境" class="vditor-anchor" href="#2-2-运行环境"><svg viewBox="0 0 16 16" version="1.1" width="16" height="16"><path fill-rule="evenodd" d="M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z"></path></svg></a></h3>
+<ul>
+<li><strong>硬件：</strong> 工业级高清相机（线扫/面阵）、高算力边缘计算服务器（配备GPU集群）、工业光源、工控机。</li>
+<li><strong>软件：</strong> Linux操作系统，Docker容器化部署，图像处理算法。</li>
+</ul>
+<hr />
+<h2 id="3--具体需求">3. 具体需求<a id="vditorAnchor-3--具体需求" class="vditor-anchor" href="#3--具体需求"><svg viewBox="0 0 16 16" version="1.1" width="16" height="16"><path fill-rule="evenodd" d="M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z"></path></svg></a></h2>
+<h3 id="3-1-业务场景与功能需求">3.1 业务场景与功能需求<a id="vditorAnchor-3-1-业务场景与功能需求" class="vditor-anchor" href="#3-1-业务场景与功能需求"><svg viewBox="0 0 16 16" version="1.1" width="16" height="16"><path fill-rule="evenodd" d="M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z"></path></svg></a></h3>
+<h4 id="3-1-1-加工过程缺陷检测模块">3.1.1 加工过程缺陷检测模块<a id="vditorAnchor-3-1-1-加工过程缺陷检测模块" class="vditor-anchor" href="#3-1-1-加工过程缺陷检测模块"><svg viewBox="0 0 16 16" version="1.1" width="16" height="16"><path fill-rule="evenodd" d="M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z"></path></svg></a></h4>
+<p>系统需支持以下六大工艺场景的缺陷自动识别：</p>
+<table>
+<thead>
+<tr>
+<th align="left">工艺场景</th>
+<th align="left">检测目标缺陷</th>
+<th align="left">功能描述</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="left"><strong>焊接</strong></td>
+<td align="left">漏焊、虚焊</td>
+<td align="left">识别焊缝连续性中断、熔深不足、未熔合等现象。</td>
+</tr>
+<tr>
+<td align="left"><strong>冲压</strong></td>
+<td align="left">表面划痕、裂纹</td>
+<td align="left">检测板材表面因模具或搬运造成的线性损伤及微裂纹。</td>
+</tr>
+<tr>
+<td align="left"><strong>打磨</strong></td>
+<td align="left">表面划痕、过磨/欠磨</td>
+<td align="left">识别残留划痕、表面粗糙度异常区域。</td>
+</tr>
+<tr>
+<td align="left"><strong>喷漆</strong></td>
+<td align="left">漆层缺陷 (流挂、橘皮、颗粒)</td>
+<td align="left">检测漆面均匀性，识别异物颗粒、流挂痕迹及厚度不均。</td>
+</tr>
+<tr>
+<td align="left"><strong>电镀</strong></td>
+<td align="left">电镀缺陷 (起泡、剥落、烧焦)</td>
+<td align="left">识别镀层结合力失效导致的气泡、局部剥落及颜色异常。</td>
+</tr>
+</tbody>
+</table>
+<h4 id="3-1-2-装配过程异常检测模块">3.1.2 装配过程异常检测模块<a id="vditorAnchor-3-1-2-装配过程异常检测模块" class="vditor-anchor" href="#3-1-2-装配过程异常检测模块"><svg viewBox="0 0 16 16" version="1.1" width="16" height="16"><path fill-rule="evenodd" d="M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z"></path></svg></a></h4>
+<p>系统需在装配线上实时监测以下异常：</p>
+<table>
+<thead>
+<tr>
+<th align="left">检测类型</th>
+<th align="left">具体异常项</th>
+<th align="left">功能描述</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="left"><strong>完整性检查</strong></td>
+<td align="left">漏装</td>
+<td align="left">识别应安装但未安装的零部件（如螺栓、垫片、传感器）。</td>
+</tr>
+<tr>
+<td align="left"><strong>正确性检查</strong></td>
+<td align="left">错装</td>
+<td align="left">识别安装了错误型号或规格的零部件。</td>
+</tr>
+<tr>
+<td align="left"><strong>方向性检查</strong></td>
+<td align="left">反装</td>
+<td align="left">识别零部件安装方向颠倒（如密封圈方向、电路板极性）。</td>
+</tr>
+<tr>
+<td align="left"><strong>位置精度</strong></td>
+<td align="left">偏移</td>
+<td align="left">检测零部件安装位置超出公差范围。</td>
+</tr>
+<tr>
+<td align="left"><strong>配合精度</strong></td>
+<td align="left">间隙异常</td>
+<td align="left">测量两个配合面之间的间隙，判断是否超出允许阈值。</td>
+</tr>
+</tbody>
+</table>
+<h4 id="3-1-3-输出数据规范">3.1.3 输出数据规范<a id="vditorAnchor-3-1-3-输出数据规范" class="vditor-anchor" href="#3-1-3-输出数据规范"><svg viewBox="0 0 16 16" version="1.1" width="16" height="16"><path fill-rule="evenodd" d="M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z"></path></svg></a></h4>
+<p>对于每一个检测到的异常，系统必须输出标准化的数据结构，包含以下字段：</p>
+<ol>
+<li><strong>异常类别 (Defect Class):</strong> 明确的缺陷名称（如：“虚焊”、“漏装螺栓”）。</li>
+<li><strong>置信度 (Confidence Score):</strong> 0.0 - 1.0 之间的浮点数，表示检测结果的可靠程度。</li>
+<li><strong>坐标位置 (Coordinates):</strong> 缺陷在图像中的位置，支持格式：
+<ul>
+<li>边界框：<code>[x_min, y_min, x_max, y_max]</code></li>
+<li>或多边形点集：<code>[[x1, y1], [x2, y2], ...]</code> (针对不规则缺陷如划痕)。</li>
+</ul>
+</li>
+<li><strong>区域大小 (Area Size):</strong> 缺陷的实际物理尺寸（mm?）或像素面积，需结合标定参数换算。</li>
+</ol>
+<h3 id="3-2-智能体特性需求--Agent-Capabilities-">3.2 智能体特性需求 (Agent Capabilities)<a id="vditorAnchor-3-2-智能体特性需求--Agent-Capabilities-" class="vditor-anchor" href="#3-2-智能体特性需求--Agent-Capabilities-"><svg viewBox="0 0 16 16" version="1.1" width="16" height="16"><path fill-rule="evenodd" d="M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z"></path></svg></a></h3>
+<ul>
+<li><strong>自适应学习：</strong> 系统应具备在线学习机制，当质检员对误报/漏报进行人工修正后，智能体能增量更新模型权重，减少同类错误。</li>
+<li><strong>多模态融合：</strong> 支持可见光图像与3D点云数据（如有）的融合分析，以提高对深度缺陷（如凹坑、间隙）的检测精度。</li>
+<li><strong>因果推断辅助：</strong> 对于高频出现的缺陷，智能体应能关联上游工艺参数（如焊接电流、喷漆压力），提供可能的原因建议。</li>
+</ul>
+<h3 id="3-3-软件指标">3.3 软件指标<a id="vditorAnchor-3-3-软件指标" class="vditor-anchor" href="#3-3-软件指标"><svg viewBox="0 0 16 16" version="1.1" width="16" height="16"><path fill-rule="evenodd" d="M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z"></path></svg></a></h3>
+<p>检缺陷尺寸大于0.2mm；单帧图像响应时间30ms；系统连续无故障时间&gt;720h；对漏焊、虚焊、裂纹等缺陷识别准确率高于90%；对漏装、错装、反装等装配问题识别准确率高于80%</p>
+<h3 id="3-5-安全与保密需求">3.5 安全与保密需求<a id="vditorAnchor-3-5-安全与保密需求" class="vditor-anchor" href="#3-5-安全与保密需求"><svg viewBox="0 0 16 16" version="1.1" width="16" height="16"><path fill-rule="evenodd" d="M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z"></path></svg></a></h3>
+<p>系统要实现行内业界所要求的三员角色控制，符合厂内相关规章制度，支持私有化部署，数据不出厂。</p>
+</div><script>    const previewElement = document.getElementById('preview');    Vditor.setContentTheme('idea-light', 'https://cdn.jsdelivr.net/gh/shuzijun/markdown-editor@2.0.5/src/main/resources/vditor/dist/css/content-theme');    Vditor.codeRender(previewElement);    Vditor.highlightRender({"enable":true,"lineNumber":false,"style":"dracula"}, previewElement, 'https://cdn.jsdelivr.net/gh/shuzijun/markdown-editor@2.0.5/src/main/resources/vditor');    Vditor.mathRender(previewElement, { cdn: 'https://cdn.jsdelivr.net/gh/shuzijun/markdown-editor@2.0.5/src/main/resources/vditor',math: {"engine":"KaTeX","inlineDigit":true,"macros":{}}});    Vditor.mermaidRender(previewElement, 'https://cdn.jsdelivr.net/gh/shuzijun/markdown-editor@2.0.5/src/main/resources/vditor', 'light');    Vditor.flowchartRender(previewElement, 'https://cdn.jsdelivr.net/gh/shuzijun/markdown-editor@2.0.5/src/main/resources/vditor');    Vditor.graphvizRender(previewElement, 'https://cdn.jsdelivr.net/gh/shuzijun/markdown-editor@2.0.5/src/main/resources/vditor');    Vditor.chartRender(previewElement, 'https://cdn.jsdelivr.net/gh/shuzijun/markdown-editor@2.0.5/src/main/resources/vditor', 'light');    Vditor.mindmapRender(previewElement, 'https://cdn.jsdelivr.net/gh/shuzijun/markdown-editor@2.0.5/src/main/resources/vditor', 'light');    Vditor.abcRender(previewElement, 'https://cdn.jsdelivr.net/gh/shuzijun/markdown-editor@2.0.5/src/main/resources/vditor');    Vditor.mediaRender(previewElement);    Vditor.speechRender(previewElement); </script>  <script src="https://cdn.jsdelivr.net/gh/shuzijun/markdown-editor@2.0.5/src/main/resources/vditor/dist/js/icons/ant.js"></script></body></html>

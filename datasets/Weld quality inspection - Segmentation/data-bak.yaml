@@ -1,0 +1,7 @@
+train: C:\Users\Administrator\Desktop\app\datasets\Weld quality inspection - Segmentation\train
+val: C:\Users\Administrator\Desktop\app\datasets\Weld quality inspection - Segmentation\valid
+
+
+nc: 6
+names: ['Bad Welding', 'Crack', 'Excess Reinforcement', 'Good Welding', 'Porosity', 'Spatters']
+
